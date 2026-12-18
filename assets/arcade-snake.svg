@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="462" viewBox="0 0 1280 462" role="img" aria-labelledby="title desc">
 <title id="title">Ali Elrouby Retro Arcade all-time contribution snake</title>
-<desc id="desc">Animated pixel snake travels through every week of GitHub contributions from 2025-11-05 to 2026-12-17: 380 contributions on 81 active days.</desc>
-<defs><path id="route" d="M105.75 290.38V348.12H125V232.62H144.25V348.12H163.5V232.62H182.75V348.12H202V232.62H221.25V348.12H240.5V232.62H259.75V348.12H279V232.62H298.25V348.12H317.5V232.62H336.75V348.12H356V232.62H375.25V348.12H394.5V232.62H413.75V348.12H433V232.62H452.25V348.12H471.5V232.62H490.75V348.12H510V232.62H529.25V348.12H548.5V232.62H567.75V348.12H587V232.62H606.25V348.12H625.5V232.62H644.75V348.12H664V232.62H683.25V348.12H702.5V232.62H721.75V348.12H741V232.62H760.25V348.12H779.5V232.62H798.75V348.12H818V232.62H837.25V348.12H856.5V232.62H875.75V348.12H895V232.62H914.25V348.12H933.5V232.62H952.75V348.12H972V232.62H991.25V348.12H1010.5V232.62H1029.75V348.12H1049V232.62H1068.25V348.12H1087.5V232.62H1106.75V348.12H1126V232.62H1145.25V348.12H1164.5V232.62H1183.75V348.12H1203V232.62H1222.25V309.62H1241.5V370.38H86.5V290.38H105.75"/></defs>
+<desc id="desc">Animated pixel snake travels through every week of GitHub contributions from 2025-11-05 to 2026-12-18: 380 contributions on 81 active days.</desc>
+<defs><path id="route" d="M105.75 290.38V348.12H125V232.62H144.25V348.12H163.5V232.62H182.75V348.12H202V232.62H221.25V348.12H240.5V232.62H259.75V348.12H279V232.62H298.25V348.12H317.5V232.62H336.75V348.12H356V232.62H375.25V348.12H394.5V232.62H413.75V348.12H433V232.62H452.25V348.12H471.5V232.62H490.75V348.12H510V232.62H529.25V348.12H548.5V232.62H567.75V348.12H587V232.62H606.25V348.12H625.5V232.62H644.75V348.12H664V232.62H683.25V348.12H702.5V232.62H721.75V348.12H741V232.62H760.25V348.12H779.5V232.62H798.75V348.12H818V232.62H837.25V348.12H856.5V232.62H875.75V348.12H895V232.62H914.25V348.12H933.5V232.62H952.75V348.12H972V232.62H991.25V348.12H1010.5V232.62H1029.75V348.12H1049V232.62H1068.25V348.12H1087.5V232.62H1106.75V348.12H1126V232.62H1145.25V348.12H1164.5V232.62H1183.75V348.12H1203V232.62H1222.25V328.88H1241.5V370.38H86.5V290.38H105.75"/></defs>
 <rect width="1280" height="462" rx="16" fill="#101014"/>
 <rect x="2" y="2" width="1276" height="458" rx="14" fill="none" stroke="#2E2C36" stroke-width="2"/>
 <rect x="22" y="22" width="1236" height="101" rx="8" fill="#16161C" stroke="#2E2C36" stroke-width="1.5"/>
@@ -10,7 +10,7 @@
 <text x="37" y="99" fill="#EEECE8" font-size="37" font-weight="900" letter-spacing="-1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">CONTRIBUTION <tspan fill="#C7F85E">SNAKE</tspan></text>
 <rect x="476" y="40" width="181" height="66" rx="5" fill="#1B2214" stroke="#C7F85E" stroke-opacity=".55"/>
 <text x="490" y="63" fill="#8E8B95" font-size="12" font-weight="bold" letter-spacing="1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SINCE 1ST PUSH</text>
-<text x="490" y="91" fill="#C7F85E" font-size="20" font-weight="bold" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">408 DAYS</text>
+<text x="490" y="91" fill="#C7F85E" font-size="20" font-weight="bold" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">409 DAYS</text>
 <rect x="669" y="40" width="181" height="66" rx="5" fill="#201A2B" stroke="#BB91F7" stroke-opacity=".55"/>
 <text x="683" y="63" fill="#8E8B95" font-size="12" font-weight="bold" letter-spacing="1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">TOTAL POINTS</text>
 <text x="683" y="91" fill="#BB91F7" font-size="20" font-weight="bold" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">380</text>
@@ -23,7 +23,7 @@
 <rect x="22" y="141" width="1236" height="254" rx="8" fill="#16161C" stroke="#2E2C36" stroke-width="1.5"/>
 <rect x="38" y="157" width="112" height="30" rx="3" fill="#241C33" stroke="#BB91F7" stroke-width="1.4"/>
 <text x="51" y="178" fill="#EEECE8" font-size="15" font-weight="bold" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LEVEL 01</text>
-<text x="166" y="177" fill="#8E8B95" font-size="12" font-weight="bold" letter-spacing=".5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">FIRST PUSH  ·  NOV 05 2025 → DEC 17 2026  ·  59 WEEKS</text>
+<text x="166" y="177" fill="#8E8B95" font-size="12" font-weight="bold" letter-spacing=".5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">FIRST PUSH  ·  NOV 05 2025 → DEC 18 2026  ·  59 WEEKS</text>
 <text x="1102" y="177" fill="#8E8B95" font-size="11" font-weight="bold" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LESS</text>
 <rect x="1110" y="166" width="13" height="13" rx="1" fill="#22212A"/>
 <rect x="1127" y="166" width="13" height="13" rx="1" fill="#3A4A24"/>
@@ -458,7 +458,8 @@
 <rect x="1214.74" y="263.62" width="15.02" height="15.02" rx="1" fill="#22212A"/>
 <rect x="1214.74" y="282.87" width="15.02" height="15.02" rx="1" fill="#22212A"/>
 <rect x="1214.74" y="302.12" width="15.02" height="15.02" rx="1" fill="#22212A"/>
-<rect x="1212.74" y="300.12" width="19.02" height="19.02" rx="2" fill="none" stroke="#D89A65" stroke-width="1.4"><animate attributeName="opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/></rect>
+<rect x="1214.74" y="321.37" width="15.02" height="15.02" rx="1" fill="#22212A"/>
+<rect x="1212.74" y="319.37" width="19.02" height="19.02" rx="2" fill="none" stroke="#D89A65" stroke-width="1.4"><animate attributeName="opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/></rect>
 <g aria-label="animated pixel snake">
 <rect x="-7.51" y="-7.51" width="15.02" height="15.02" rx="1" fill="#675CAC" stroke="#101014" stroke-width=".7"><animateMotion dur="39.69s" begin="-39.190s" repeatCount="indefinite" rotate="auto"><mpath href="#route" xlink:href="#route"/></animateMotion></rect>
 <rect x="-7.51" y="-7.51" width="15.02" height="15.02" rx="1" fill="#7766BD" stroke="#101014" stroke-width=".7"><animateMotion dur="39.69s" begin="-39.273s" repeatCount="indefinite" rotate="auto"><mpath href="#route" xlink:href="#route"/></animateMotion></rect>
@@ -475,6 +476,6 @@
 </g></g>
 <rect x="22" y="409" width="1236" height="33" rx="4" fill="#1B1B22" stroke="#2E2C36"/>
 <text x="40" y="430.5" fill="#C7F85E" font-size="13" font-weight="bold" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">▶ PRESS START  ·  ALIELROUBY</text>
-<text x="640" y="430.5" fill="#EEECE8" font-size="12" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SYNCED 2026-12-17  ·  DAILY / 04:23 UTC</text>
+<text x="640" y="430.5" fill="#EEECE8" font-size="12" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SYNCED 2026-12-18  ·  DAILY / 04:23 UTC</text>
 <text x="1240" y="430.5" fill="#BB91F7" font-size="12" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">REAL GITHUB DATA</text>
 </svg>
